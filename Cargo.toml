@@ -1,0 +1,16 @@
+[package]
+name = "lib_temp_size"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+napi = { version="^3.5.2", features = ["async"] }
+napi-derive = "^3"
+fs_extra = "1.3.0"
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+
+[build-dependencies]
+napi-build = "1"
